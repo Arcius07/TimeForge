@@ -1,0 +1,13 @@
+[project]
+name = "timeforge"
+version = "0.1.0"
+description = "TimeForge is an application for creating and managing structured daily routines. It allows users to define time-based tasks, organize their day, and track schedules in a clear and consistent way."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.136.1",
+    "fastapi-users[sqlalchemy]>=15.0.5",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.46.0",
+]
